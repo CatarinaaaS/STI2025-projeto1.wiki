@@ -10,3 +10,8 @@
 
 ###### Nível 6
 
+## Paragrafos
+
+Como escrever um paragrafo?
+Sera que esta linha está num paragrafo separado da primeira?
+Isto é uma nova linha...
