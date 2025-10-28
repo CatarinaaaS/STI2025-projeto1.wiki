@@ -49,3 +49,46 @@ escrevendo um numero, seguindo de
  3. LICENCIATURAS
     1. LESTI
 
+
+## Realce
+
+- **negrito** - iniciar e finalizar com **
+- *italico* - iniciar e finalizar com *
+- ~~rasurado~~ - iniciar e finalizar com ~~
+- ``monoespaço`` - iniciar e finalizar com ``
+
+## Links
+
+Para criar links utiliza-se parentesis retos e parentesis curvos
+
+- [texto](link)
+- [Universidade do Algarve](https://ualg.pt)
+
+links de referencia
+
+- [Google home][Google]
+- [Github][1]
+- [Markdown Guide]
+
+[Google]: https://google.com
+[1]: https://github.com
+[Markdown Guide]: https://www.markdownguide.org
+
+
+## Imagens
+
+Imagens são como links, só com um ponto de exclamação no inicio
+
+![markdown](https://seekicon.com/free-icon-download/markdown_4.png)
+
+## Codigo
+
+Posso escrever codigo que vai aparecer na mesma linha usando `print("ola")` como é este caso
+
+blocos de código
+
+```python 
+n = input("qual o numero")
+y = 2*n
+print(y)
+```
